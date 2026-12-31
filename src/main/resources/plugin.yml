@@ -1,0 +1,11 @@
+name: Wave
+version: 1.0
+main: ru.wave.WavePlugin
+api-version: '1.20'
+commands:
+  wave:
+    description: Выдача свитка «Волна»
+    permission: wave.use
+permissions:
+  wave.use:
+    default: op
